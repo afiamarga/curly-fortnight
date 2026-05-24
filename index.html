@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Margaret's Stories | Home</title>
+    <style>
+        :root {
+            --bg-color: #fdfbf7;
+            --text-color: #2c3e50;
+            --accent-color: #8e44ad;
+            --light-accent: #f5f0f9;
+        }
+        body {
+            font-family: 'Georgia', serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.8;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #fff;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+        }
+        nav .logo {
+            font-weight: bold;
+            font-size: 1.4rem;
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+        nav .links a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav .links a:hover {
+            color: var(--accent-color);
+        }
+        .hero {
+            max-width: 800px;
+            margin: 60px auto;
+            text-align: center;
+            padding: 0 20px;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #1a252f;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            color: #666;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .featured-story {
+            background: #fff;
+            border: 1px solid #eef0f2;
+            border-radius: 8px;
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+            margin-bottom: 60px;
+        }
+        .story-tag {
+            background-color: var(--light-accent);
+            color: var(--accent-color);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background-color: #732d91;
+        }
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #999;
+            font-size: 0.9rem;
+            border-top: 1px solid #eee;
+            margin-top: 80px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#" class="logo">Margaret Writes</a>
+            <div class="links">
+                <a href="#stories">Stories</a>
+                <a href="#about">About</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to My Storytelling World</h1>
+        <p>Step into deep worlds, complex characters, and young adult fiction crafted chapter by chapter.</p>
+    </section>
+
+    <div class="container">
+        
+        <section id="stories">
+            <div class="featured-story">
+                <span class="story-tag">Featured YA Fiction</span>
+                <h2>Ego</h2>
+                <p><em>Follow the journey of Kiana as she steps out of her comfort zone and navigates the chaotic, thrilling, and transformative world of entering university life.</em></p>
+                <p>New chapters are updated regularly.
